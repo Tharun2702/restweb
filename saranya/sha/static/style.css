@@ -1,0 +1,58 @@
+body {
+    background-color: #fff8e7;
+    text-align: center;
+    font-family: Arial;
+}
+
+.navbar {
+    background-color: #263b35;
+    padding: 20px;
+}
+
+.navbar h2 {
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+}
+
+h1 {
+    color: brown;
+    font-size: 40px;
+}
+
+p {
+    font-size: 18px;
+    color: #333333;
+}
+
+h2 {
+    color: brown;
+}
+
+.food {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+
+.food-item {
+    background-color: white;
+    width: 220px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.food-item img {
+    width: 180px;
+    height: 150px;
+    margin: 10px;
+    border-radius: 10px;
+}
